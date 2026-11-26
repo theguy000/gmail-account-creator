@@ -1,0 +1,14 @@
+# Browser layer. Pinned because Camoufox 0.4.11 speaks the Juggler protocol
+# of playwright 1.56; newer playwright sends options the Camoufox build rejects.
+camoufox[geoip]==0.4.11
+playwright==1.56.0
+
+# Terminal UI, account storage and proxy checks.
+rich>=13.7.0
+requests>=2.31.0
+
+# QR wall. Google now puts the verification URL only inside the QR bitmap, so
+# the handoff decodes the image. Pillow loads the captured bytes and zxing-cpp
+# reads the code; both ship Windows wheels.
+pillow>=10.0.0
+zxing-cpp>=2.2.0
